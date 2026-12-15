@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Edin — Brand Studio</title>
+    <meta
+      name="description"
+      content="Edin is a branding studio. We name, shape and polish brands until they are the one thing on the shelf people reach for."
+    />
+    <meta property="og:title" content="Edin — Brand Studio" />
+    <meta
+      property="og:description"
+      content="Edin is a branding studio. We name, shape and polish brands until they are the one thing on the shelf people reach for."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#070c2c" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 88 99'%3E%3Cpath d='M44 26c-6-5-15-6-22-2C10 30 6 44 9 58c3 15 12 32 23 37 5 2 8 0 12-1 4 1 7 3 12 1 11-5 20-22 23-37 3-14-1-28-13-34-7-4-16-3-22 2z' fill='%23ffb35c'/%3E%3Cpath d='M44 26c0-8 2-15 7-21' stroke='%23070c2c' stroke-width='5' fill='none'/%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Mulish:wght@300;400;500&family=DM+Mono:wght@400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preload" as="image" href="/assets/sky.webp" />
+    <link rel="preload" as="image" href="/assets/branch.webp" />
+    <link rel="preload" as="image" href="/assets/apple.webp" />
+    <link rel="preload" as="image" href="/assets/hand.webp" />
+  </head>
+  <body>
+    <script>
+      document.documentElement.classList.add('is-loading');
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        document.documentElement.classList.add('reduced');
+      }
+      if (new URLSearchParams(window.location.search).get('autostart') === '1') {
+        document.documentElement.classList.add('fast-start');
+      }
+    </script>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
